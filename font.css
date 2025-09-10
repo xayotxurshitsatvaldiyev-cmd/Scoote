@@ -1,0 +1,82 @@
+@font-face {
+    font-family: "Mono";
+    src: url(./fonts/SpaceMono-Regular.ttf);
+    font-weight: 700 !important;
+}
+
+@font-face {
+    font-family: "lexend";
+    src: url(./fonts/LexendDeca-Regular.ttf);
+    font-weight: 400;
+}
+
+body {
+    font-family: "Mono", Sans-serif !important;
+}
+
+.pcha,
+.buttoncha {
+    font-size: 15px !important;
+    font-weight: 700 !important;
+
+}
+
+.hero-title {
+    font-weight: bold !important;
+    font-size: 56px !important;
+}
+
+.section-titlecha,
+.aside-titlecha {
+    font-size: 24px !important;
+    color: rgba(73, 85, 103, 1);
+}
+
+.aside-titlecha {
+    font-size: 48px !important;
+    font-weight: 700 !important;
+}
+
+.section-textcha,
+.aside-textcha {
+    font-size: 15px !important;
+    font-family: "lexend" !important;
+}
+
+.hero-text {
+    font-weight: bold !important;
+    font-size: 15px !important;
+    font-weight: 400 !important;
+}
+
+.footer-title {
+    font-family: "Mono", sans-serif !important;
+    font-size: 48px !important;
+    font-weight: 700 !important;
+}
+
+@media(max-width: 576px) {
+    .hero-title {
+        font-size: 35px !important;
+    }
+
+    .hero-text {
+        font-size: 12px !important;
+    }
+
+    .section-titlecha {
+        font-size: 20px !important;
+    }
+
+    .section-textcha {
+        font-size: 15px !important;
+    }
+
+    .aside-titlecha {
+        font-size: 32px !important;
+    }
+
+    .footer-title {
+        font-size: 32px !important;
+    }
+}
